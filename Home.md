@@ -17,8 +17,13 @@ _This mode writes to 2 different log files:_
 
 # Libraries - 
 **time -** use of "sleep" function, for pausing the service monitoring according to the time set by the user.
+
 **Platform -** use for defining what operation system there is to the user (windows/ linux), and according to that monitor the services.
+
 **Logging -** use for writing into the log files.
+
 **Threeading -** use to active two services parallel.
+
 **Subprocess –** use for monitoring services in Linux system.
+
 **Psutil –** use for monitoring services in Windows system.
